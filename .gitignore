@@ -1,23 +1,21 @@
-### AL ###
-#Template for AL projects for Dynamics 365 Business Central
-#launch.json folder
+# R
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.user/
+output/_analysis_objects.rds
+
+# Python (verification mirror — should be deleted, but just in case)
+__pycache__/
+*.pyc
+.venv/
+_internal_*.py
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
 .vscode/
-#Cache folder
-.alcache/
-#Symbols folder
-.alpackages/
-#Snapshots folder
-.snapshots/
-#Testing Output folder
-.output/
-#Extension App-file
-*.app
-#Rapid Application Development File
-rad.json
-#Translation Base-file
-*.g.xlf
-#License-files
-*.bclicense
-*.flf
-#Test results file
-TestResults.xml
+.idea/
+*.swp
